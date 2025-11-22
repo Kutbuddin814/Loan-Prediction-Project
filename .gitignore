@@ -1,0 +1,6 @@
+# Ignore temporary files
+*.pyc
+__pycache__/
+
+# Ignore Jupyter files
+.ipynb_checkpoints/
